@@ -1,0 +1,122 @@
+/* LoginPage.css */
+
+/* Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #5f39e7, #4a7acb);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container / Card with glassmorphism */
+.login-container {
+  max-width: 550px;
+  width:  100%;
+  padding: 40px 30px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Smooth fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Title */
+.login-container h1 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Form */
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Inputs */
+.login-container input[type="email"],
+.login-container input[type="password"] {
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.login-container input[type="email"]:focus,
+.login-container input[type="password"]:focus {
+  background: #fff;
+  box-shadow: 0 0 10px rgba(66, 133, 244, 0.6);
+  transform: scale(1.02);
+}
+
+/* Submit button */
+.login-container button[type="submit"] {
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #34a853, #0f9d58);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.login-container button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(52, 168, 83, 0.4);
+}
+
+/* Google Button */
+.login-container .google-btn {
+  background: linear-gradient(135deg, #4285F4, #1a73e8);
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.login-container .google-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(66, 133, 244, 0.4);
+}
+
+/* Toggle link */
+.login-container p.toggle-link {
+  margin-top: 20px;
+  color: #ffd369;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.login-container p.toggle-link:hover {
+  color: #ffdd57;
+  text-decoration: underline;
+}
